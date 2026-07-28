@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "flappy bird game", "flappy bird game\flappy bird game.csproj", "{BDC3C33A-2B78-4BFC-9ED5-344CC5BC998C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BDC3C33A-2B78-4BFC-9ED5-344CC5BC998C}.Debug|x86.ActiveCfg = Debug|x86
+		{BDC3C33A-2B78-4BFC-9ED5-344CC5BC998C}.Debug|x86.Build.0 = Debug|x86
+		{BDC3C33A-2B78-4BFC-9ED5-344CC5BC998C}.Release|x86.ActiveCfg = Release|x86
+		{BDC3C33A-2B78-4BFC-9ED5-344CC5BC998C}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,7 @@
+D:\HCI_Lab_Project\flappy bird game\flappy bird game\bin\Debug\flappy bird game.exe
+D:\HCI_Lab_Project\flappy bird game\flappy bird game\bin\Debug\flappy bird game.pdb
+D:\HCI_Lab_Project\flappy bird game\flappy bird game\obj\x86\Debug\flappy_bird_game.Form1.resources
+D:\HCI_Lab_Project\flappy bird game\flappy bird game\obj\x86\Debug\flappy_bird_game.Properties.Resources.resources
+D:\HCI_Lab_Project\flappy bird game\flappy bird game\obj\x86\Debug\flappy bird game.csproj.GenerateResource.Cache
+D:\HCI_Lab_Project\flappy bird game\flappy bird game\obj\x86\Debug\flappy bird game.exe
+D:\HCI_Lab_Project\flappy bird game\flappy bird game\obj\x86\Debug\flappy bird game.pdb
